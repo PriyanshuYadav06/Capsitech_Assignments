@@ -1,0 +1,233 @@
+/* RESET */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+}
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+
+html, body {
+  width: 100%;
+  overflow-x: hidden;
+  font-family: 'Inter', sans-serif;
+  line-height: 1.6;
+  background-color: #fff;
+  color: #050038;
+}
+
+img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.container {
+  width: 100%;
+  max-width: 1200px;
+  margin: auto;
+  padding: 0 20px;
+}
+
+/* NAVIGATION */
+nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 20px;
+}
+
+.navLinks,
+.leftNav,
+.rightNav,
+.earthCon {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.hamburger {
+  display: none;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+nav a {
+  text-decoration: none;
+  color: #050038;
+  font-size: 16px;
+  transition: color 0.3s;
+}
+
+nav a:hover {
+  color: #4262ff;
+}
+
+.sign-up-button {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background-color: #4262ff;
+  color: #fff;
+  padding: 12px 24px;
+  border-radius: 30px;
+  cursor: pointer;
+  font-weight: 500;
+  transition: background-color 0.3s ease, box-shadow 0.3s ease;
+}
+
+.sign-up-button:hover {
+  background-color: #3a4fc2;
+  box-shadow: 0 8px 20px rgba(67, 97, 238, 0.4);
+}
+
+.arrow {
+  transition: transform 0.3s ease;
+}
+
+.sign-up-button:hover .arrow {
+  transform: translateX(5px);
+}
+
+/* HEADER SECTION */
+.headerSection {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 40px;
+  padding: 60px 20px;
+}
+
+.leftSecOne,
+.rightSecOne {
+  flex: 1 1 500px;
+  max-width: 600px;
+}
+
+.leftSecOne h1 {
+  font-size: 48px;
+  font-weight: 700;
+  margin-bottom: 20px;
+}
+
+.leftSecOnePara,
+.leftSecOneBtn p {
+  font-size: 18px;
+  color: #666;
+}
+
+.leftSecOneBtn {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin-top: 20px;
+}
+
+.leftSecOneBtn input {
+  padding: 14px 20px;
+  border-radius: 30px;
+  border: 2px solid #ccc;
+  font-size: 16px;
+  outline: none;
+}
+
+/* GENERAL SECTIONS */
+section {
+  padding: 60px 20px;
+}
+
+.sectionTitle {
+  font-size: 36px;
+  text-align: center;
+  font-weight: 700;
+  margin-bottom: 40px;
+}
+
+/* BOXES AND COLUMNS */
+.boxes,
+.LeftRight,
+.sectionSecondRow,
+.notes,
+.sectionSixLogos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+.box,
+.note,
+.card {
+  flex: 1 1 300px;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  background-color: #fff;
+}
+
+/* FOOTER */
+footer {
+  background-color: #050038;
+  color: #fff;
+  padding: 60px 20px;
+}
+
+.footerTop,
+.footerBottom,
+.insideFooterBottom {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 20px;
+}
+
+footer a,
+footer p {
+  color: #fff;
+  font-size: 14px;
+  text-decoration: none;
+}
+
+footer a:hover,
+footer p:hover {
+  color: #4262ff;
+  text-decoration: underline;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .hamburger {
+    display: block;
+  }
+  .rightNav,
+  .navSignUp,
+  .earthCon {
+    display: none;
+  }
+  .leftSecOne h1 {
+    font-size: 32px;
+  }
+  .sectionTitle {
+    font-size: 28px;
+  }
+}
+
+@media (max-width: 480px) {
+  .leftSecOne h1 {
+    font-size: 24px;
+  }
+  .sign-up-button {
+    padding: 10px 16px;
+    font-size: 14px;
+  }
+  nav a {
+    font-size: 13px;
+  }
+}

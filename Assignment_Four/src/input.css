@@ -1,0 +1,196 @@
+@import "tailwindcss";
+.car1 {
+  top: 20%;
+  left: -10%;
+}
+.car2 {
+  right: -5%;
+  top: 30%;
+}
+.car3 {
+  bottom: 20px;
+  right: -20px;
+}
+.plane {
+  width: 8vw;
+  right: 0;
+  top: -100px;
+}
+.rope {
+  width: 5vw;
+  top: -22px;
+  right: 80px;
+}
+@media(width<650px){
+  .box p{
+  font-size:15px;
+}
+}
+@media(width<470px){
+  .box p{
+  font-size:9px;
+}
+}
+@media(width>1285px){
+  .rope{
+    width: 3vw;
+  top: -11px;
+  right: 85px;
+  }
+}
+@media (width<1285px) {
+  .rope {
+    top: -39px;
+    right: 62px;
+  }
+}
+@media (width<1031px) {
+  .plane {
+    right: 13px;
+    top: -89px;
+  }
+}
+@media (width<770px) {
+  .plane {
+    top: -24px;
+    right: -59px;
+  }
+  .rope {
+    top: 11px;
+    right: -23px;
+  }
+}
+@media (width<550px) {
+  .plane {
+    top: -19px;
+    right: -54px;
+  }
+}
+@media (width<450px) {
+  .plane {
+    top: -12px;
+    right: -46px;
+  }
+}
+@media (width<950px) {
+  .car1 {
+    /* left: -40%; */
+            left: -18%;
+  }
+  .car2 {
+    right: -7%;
+  }
+}
+@media (width<761px) {
+  .car2 {
+    right: -41%;
+  }
+}
+@media (width<550px) {
+  .car1 img {
+    width: 20px;
+    height: 20px;
+  }
+  .car2 img {
+    width: 20px;
+    height: 20px;
+  }
+  .car3 img {
+    width: 20px;
+    height: 20px;
+  }
+  .car3 {
+    bottom: -9px;
+    right: -47px;
+  }
+}
+@media (width<600px) {
+  .Txt {
+    font-size: 2.2vw;
+  }
+}
+@media (width<1074px) {
+  .CircleImg {
+    right: 20px;
+    bottom: 59px;
+  }
+}
+@media (width<800px) {
+  .CircleImg {
+    right: 13px;
+    bottom: 47px;
+  }
+}
+@media (width<600px) {
+  .CircleImg {
+    right: 12px;
+    bottom: 27px;
+  }
+}
+.box1,
+.box2,
+.box3,
+.box4,
+.box5 {
+  position: relative;
+  box-shadow: none;
+  background-color: transparent;
+}
+.box1 {
+  bottom: 28px;
+  left: -12px;
+}
+.box2 {
+  bottom: 6px;
+}
+.box3 {
+  bottom: 20px;
+}
+.box4 {
+  bottom: 61px;
+}
+.box5 {
+  bottom: 86px;
+}
+@media (width<1052px) {
+  .box5 {
+    bottom: 76px;
+  }
+  .box4 {
+    bottom: 54px;
+  }
+}
+@media (width<935px) {
+  .box5 {
+    bottom: 61px;
+  }
+  .box4 {
+    bottom: 42px;
+  }
+}
+@media (width<720px) {
+  .box5 {
+    bottom: 47px;
+  }
+  .box1 {
+    bottom: 18px;
+  }
+}
+@media (width<600px) {
+  .box4 {
+    bottom: 27px;
+  }
+}
+@media (width<526px) {
+  .box5 {
+    bottom: 32px;
+  }
+  .box3 {
+    bottom: 9px;
+  }
+}
+@media(width<883px){
+  .image33{
+    bottom:-5%;
+  }
+}

@@ -1,0 +1,258 @@
+export const evaluationData = [
+  {
+    team: "Team 1",
+    students: [
+      {
+        name: "Dashrath Suthar",
+        evaluations: [
+          {
+            evaluator: "Anand Sir",
+            marks: {
+              projectOverview: 8,
+              technicalExecution: null,
+              codeQuality: null,
+              useOfTechnology: null,
+              innovation: null,
+              presentation: 7,
+              communication: 7,
+              teamCoordination: 6,
+              individualContribution: 6,
+              projectImpact: null,
+              average: 6.8,
+            },
+          },
+          {
+            evaluator: "Rajesh Sir",
+            marks: {
+              projectOverview: 7.5,
+              technicalExecution: 6,
+              codeQuality: 7,
+              useOfTechnology: 6,
+              innovation: 6.5,
+              presentation: 7.5,
+              communication: 8,
+              teamCoordination: 7,
+              individualContribution: 8,
+              projectImpact: 7,
+              average: 7.05,
+            },
+          },
+        ],
+      },
+      {
+        name: "Nilesh Suthar",
+        evaluations: [
+          {
+            evaluator: "Anand Sir",
+            marks: {
+              projectOverview: 8,
+              technicalExecution: null,
+              codeQuality: null,
+              useOfTechnology: null,
+              innovation: null,
+              presentation: 7,
+              communication: 7,
+              teamCoordination: 6,
+              individualContribution: 7,
+              projectImpact: null,
+              average: 7.0,
+            },
+          },
+        ],
+      },
+    ],
+    overallAverage: 6.83,
+  },
+  {
+    team: "Team 2",
+    students: [
+      {
+        name: "Dashrath Suthar",
+        evaluations: [
+          {
+            evaluator: "Anand Sir",
+            marks: {
+              projectOverview: 8,
+              technicalExecution: null,
+              codeQuality: null,
+              useOfTechnology: null,
+              innovation: null,
+              presentation: 7,
+              communication: 7,
+              teamCoordination: 6,
+              individualContribution: 6,
+              projectImpact: null,
+              average: 6.8,
+            },
+          },
+          {
+            evaluator: "Rajesh Sir",
+            marks: {
+              projectOverview: 7.5,
+              technicalExecution: 6,
+              codeQuality: 7,
+              useOfTechnology: 6,
+              innovation: 6.5,
+              presentation: 7.5,
+              communication: 8,
+              teamCoordination: 7,
+              individualContribution: 8,
+              projectImpact: 7,
+              average: 7.05,
+            },
+          },
+        ],
+      },
+      {
+        name: "Nilesh Suthar",
+        evaluations: [
+          {
+            evaluator: "Anand Sir",
+            marks: {
+              projectOverview: 8,
+              technicalExecution: null,
+              codeQuality: null,
+              useOfTechnology: null,
+              innovation: null,
+              presentation: 7,
+              communication: 7,
+              teamCoordination: 6,
+              individualContribution: 7,
+              projectImpact: null,
+              average: 7.0,
+            },
+          },
+        ],
+      },
+    ],
+    overallAverage: 6.83,
+  },
+  {
+    team: "Team 3",
+    students: [
+      {
+        name: "Dashrath Suthar",
+        evaluations: [
+          {
+            evaluator: "Anand Sir",
+            marks: {
+              projectOverview: 8,
+              technicalExecution: null,
+              codeQuality: null,
+              useOfTechnology: null,
+              innovation: null,
+              presentation: 7,
+              communication: 7,
+              teamCoordination: 6,
+              individualContribution: 6,
+              projectImpact: null,
+              average: 6.8,
+            },
+          },
+          {
+            evaluator: "Rajesh Sir",
+            marks: {
+              projectOverview: 7.5,
+              technicalExecution: 6,
+              codeQuality: 7,
+              useOfTechnology: 6,
+              innovation: 6.5,
+              presentation: 7.5,
+              communication: 8,
+              teamCoordination: 7,
+              individualContribution: 8,
+              projectImpact: 7,
+              average: 7.05,
+            },
+          },
+        ],
+      },
+      {
+        name: "Nilesh Suthar",
+        evaluations: [
+          {
+            evaluator: "Anand Sir",
+            marks: {
+              projectOverview: 8,
+              technicalExecution: null,
+              codeQuality: null,
+              useOfTechnology: null,
+              innovation: null,
+              presentation: 7,
+              communication: 7,
+              teamCoordination: 6,
+              individualContribution: 7,
+              projectImpact: null,
+              average: 7.0,
+            },
+          },
+        ],
+      },
+    ],
+    overallAverage: 6.83,
+  },
+  {
+    team: "Team 4",
+    students: [
+      {
+        name: "Dashrath Suthar",
+        evaluations: [
+          {
+            evaluator: "Anand Sir",
+            marks: {
+              projectOverview: 8,
+              technicalExecution: null,
+              codeQuality: null,
+              useOfTechnology: null,
+              innovation: null,
+              presentation: 7,
+              communication: 7,
+              teamCoordination: 6,
+              individualContribution: 6,
+              projectImpact: null,
+              average: 6.8,
+            },
+          },
+          {
+            evaluator: "Rajesh Sir",
+            marks: {
+              projectOverview: 7.5,
+              technicalExecution: 6,
+              codeQuality: 7,
+              useOfTechnology: 6,
+              innovation: 6.5,
+              presentation: 7.5,
+              communication: 8,
+              teamCoordination: 7,
+              individualContribution: 8,
+              projectImpact: 7,
+              average: 7.05,
+            },
+          },
+        ],
+      },
+      {
+        name: "Nilesh Suthar",
+        evaluations: [
+          {
+            evaluator: "Anand Sir",
+            marks: {
+              projectOverview: 8,
+              technicalExecution: null,
+              codeQuality: null,
+              useOfTechnology: null,
+              innovation: null,
+              presentation: 7,
+              communication: 7,
+              teamCoordination: 6,
+              individualContribution: 7,
+              projectImpact: null,
+              average: 7.0,
+            },
+          },
+        ],
+      },
+    ],
+    overallAverage: 6.83,
+  },
+];

@@ -1,0 +1,35 @@
+.Container{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    padding:4vw;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    transition: 0.3s;
+    background: rgba(255, 255, 255, 0.2);
+    cursor: pointer;
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+    gap:30px;
+}
+.Container:hover
+{
+    transform: scale(1.02);
+}
+.img1{
+    width:80px;
+}
+.innerCon{
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    align-items: center;
+    gap:5px;
+}
+.CardCon{
+    display: flex;
+    width: 100%;
+    justify-content:space-around;
+    margin-top: 20px;
+}

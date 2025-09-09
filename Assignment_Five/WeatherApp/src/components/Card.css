@@ -1,0 +1,15 @@
+.InformationCon{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+}
+.InformationCon img{
+    width: 35px;
+}
+.spanCon{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 16px;
+}

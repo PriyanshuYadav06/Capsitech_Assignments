@@ -1,0 +1,701 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Bebas Neue";
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+}
+
+body {
+  background-color: black;
+  color: white;
+  margin-inline: auto;
+  max-width: 2000px;
+}
+
+a {
+  color: white;
+  text-decoration: none;
+}
+
+.light-mode {
+  background-color: white;
+  color: black;
+}
+
+body.light-mode nav a {
+  color: black;
+}
+
+body.light-mode .hero-link i {
+  color: black;
+}
+
+.line {
+  height: 2px;
+  background-color: gray;
+  margin-top: 140px;
+}
+
+nav {
+  width: 90%;
+  height: 100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px;
+  margin-inline: auto;
+}
+
+nav a {
+  transition: all 0.3s ease-in-out;
+}
+
+nav a:hover {
+  color: #007bff;
+  transform: scale(1.05);
+}
+
+.nav-left {
+  font-size: 32px;
+}
+
+.nav-right {
+  display: flex;
+  font-size: 30px;
+  gap: 3vw;
+}
+
+.hero {
+  padding: 20px;
+  margin-top: 50px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.hero-left h1 {
+  font-size: 6rem;
+  position: relative;
+  cursor: pointer;
+}
+
+.hero-left h1::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0px;
+  width: 0;
+  height: 3px;
+  background-color: #007bff;
+  transition: all 0.4s ease;
+}
+
+.hero-left h1:hover::after {
+  width: 100%;
+}
+
+.hero-left p {
+  font-size: 2rem;
+  color: gray;
+}
+
+.hero-right img {
+  width: 25rem;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+.hero-right img:hover {
+  transform: scale(1.05);
+}
+
+.hero-link {
+  margin-top: 20px;
+  display: flex;
+  gap: 10px;
+}
+
+.hero-link a {
+  font-size: 2.5rem;
+  transition: all 0.3s ease-in-out;
+}
+
+.hero-link a:hover {
+  transform: scale(1.2);
+}
+
+.hero-link a:hover i {
+  color: #007bff;
+}
+
+.WorkSetion {
+  padding: 100px;
+  padding-top: 50px;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+}
+
+.WorkSetionHeading h1 {
+  font-size: 4.5rem;
+  position: relative;
+  cursor: pointer;
+}
+
+.WorkSetionHeading h1::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  height: 3px;
+  width: 0%;
+  background-color: #007bff;
+  transition: all 0.4s ease;
+}
+
+.WorkSetionHeading h1:hover::after {
+  width: 50%;
+}
+
+.WorkSetionHeading p {
+  font-size: 2.5rem;
+  color: gray;
+}
+
+.WorkSetionProject {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 50px;
+}
+
+.WorkSetionLeft {
+  padding: 4vw;
+  background-color: rgba(128, 128, 128, 0.775);
+  border-radius: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.WorkSetionLeft img {
+  width: 25rem;
+  border-radius: 20px;
+  transition: all 0.3s ease-in-out;
+}
+
+.WorkSetionLeft img:hover {
+  transform: scale(1.05);
+}
+
+.WorkSetionRight {
+  margin-left: 50px;
+}
+
+.WorkSetionRight h1 {
+  font-size: 3rem;
+  position: relative;
+  cursor: pointer;
+}
+
+.WorkSetionRight h1::after {
+  content: "";
+  position: absolute;
+  height: 3px;
+  width: 0%;
+  background-color: #007bff;
+  left: 0;
+  bottom: 0;
+  transition: all 0.3s ease-in-out;
+}
+
+.WorkSetionRight h1:hover::after {
+  width: 50%;
+}
+
+.WorkSetionRight span {
+  font-size: 1.5rem;
+  color: rgb(128, 128, 128);
+}
+
+.WorkSetionRight p {
+  margin-top: 10px;
+  font-family: "Poppins";
+}
+
+.skills {
+  margin-top: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.skills div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  background-color: rgb(128 128 128 / 43%);
+  border-radius: 0.5vw;
+  font-size: 1.2rem;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+.skills button {
+  transition: all 0.3s ease-in-out;
+}
+
+.skills div:hover {
+  background-color: #007bff;
+  transform: scale(1.05);
+}
+
+.skills button:hover {
+  background-color: #007bff;
+  transform: scale(1.05);
+}
+
+.liveDemo {
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  gap: 5px;
+  margin-top: 20px;
+  font-size: 2rem;
+  color: rgb(211, 233, 122);
+}
+
+.liveDemo div {
+  transition: all 0.3s ease-in-out;
+}
+
+.fa-arrow-right {
+  transition: all 0.3s ease-in-out;
+}
+
+.liveDemo:hover i {
+  transform: translateX(10px);
+}
+
+.AboutContent {
+  display: flex;
+  justify-content: center;
+}
+
+.AboutSection {
+  padding: 100px;
+}
+
+.AboutLeft {
+  font-size: 5rem;
+  position: relative;
+  cursor: pointer;
+}
+
+.AboutLeft::after {
+  content: "";
+  height: 3px;
+  background-color: #007bff;
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  transition: all 0.3s ease-in-out;
+}
+
+.AboutLeft:hover::after {
+  width: 100%;
+}
+
+.AboutRight {
+  margin-left: 20vw;
+}
+
+.AboutRight h1 {
+  font-size: 1.5rem;
+  color: rgb(128, 128, 128);
+}
+
+.AboutRight p {
+  margin-top: 10px;
+  font-family: "Poppins";
+  font-style: italic;
+}
+
+.AboutRight p a {
+  color: rgb(211, 233, 122);
+  position: relative;
+}
+
+.AboutRight p a::after {
+  content: "";
+  position: absolute;
+  height: 2px;
+  background-color: #007bff;
+  width: 0;
+  bottom: 0;
+  left: 0;
+  transition: all 0.3s ease-in-out;
+}
+
+.AboutRight p a:hover {
+  color: #007bff;
+}
+
+.AboutRight p a:hover::after {
+  width: 100%;
+}
+
+.Download {
+  display: inline-block;
+  border-radius: 28px;
+  padding: 10px;
+  border: 1px solid white;
+  font-size: 1rem;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+.Download:hover {
+  transform: scale(1.05);
+  background-color: #007bff
+}
+
+body.light-mode .Download {
+  background-color: black;
+  color: white;
+}
+
+.imageCapsi {
+  padding: 10px;
+  border-radius: 16px;
+  background-color: gray;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-top: 50px;
+  max-height: 500px;
+  overflow: hidden;
+}
+
+.imageCapsi img {
+  width: 35rem;
+  border-radius: 16px;
+}
+
+.AboutContent2 {
+  margin-top: 50px;
+}
+
+.AboutContent2 button {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 10px;
+  border-radius: 28px;
+  border: 1px solid white;
+  font-size: 1.3rem;
+  cursor: pointer;
+}
+
+.top {
+  display: inline-block;
+  font-style: italic;
+  margin-top: 15px;
+  font-size: 1.2rem;
+  color: rgb(211, 233, 122);
+  cursor: pointer;
+  position: relative;
+}
+
+.top::after {
+  content: "";
+  position: absolute;
+  height: 3px;
+  background-color: #007bff;
+  width: 0;
+  bottom: 0;
+  left: 0;
+  transition: all 0.3s ease-in-out;
+}
+
+.top:hover {
+  color: #007bff;
+}
+
+.top:hover::after {
+  width: 100%;
+}
+
+.ContactSection {
+  padding: 100px;
+}
+
+.ContactSection .AboutContent {
+  align-items: center;
+}
+
+.Form {
+  display: flex;
+  justify-content: space-around;
+  flex-direction: column;
+  gap: 10px;
+  height: 100%;
+  padding: 20px;
+  width: 35rem;
+  border-radius: 16px;
+  background-color: rgb(128, 128, 128);
+}
+
+.Form div {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.Form div label {
+  font-size: 2rem;
+}
+
+.Form div input,
+.Form div textarea {
+  padding: 10px;
+  background-color: #f0f0f0;
+  border-radius: 10px;
+  font-size: 16px;
+  color: black;
+  font-family: "Poppins";
+}
+
+.Form div input:focus,
+.Form div textarea:focus {
+  outline: none;
+  border-color: #007bff;
+}
+
+.Form div p {
+  color: red;
+  font-size: 1rem;
+  display: none;
+}
+
+.Form button {
+  padding: 10px;
+  border-radius: 10px;
+  background-color: #007bff;
+  font-size: 1.5rem;
+  cursor: pointer;
+  border: none;
+  color: white;
+  transition: all 0.3s ease-in-out;
+}
+
+.Form button:hover {
+  background-color: #0056b3;
+  transform: scale(1.05);
+}
+
+.floatingSunMoon {
+  position: fixed;
+  top: 35px;
+  right: 15px;
+  font-size: 1.5rem;
+  cursor: pointer;
+  z-index: 10;
+}
+
+.sun {
+  color: white;
+}
+
+.moon {
+  color: black;
+}
+
+.floatingUp {
+  position: fixed;
+  bottom: 25px;
+  right: 15px;
+  font-size: 1.5rem;
+  cursor: pointer;
+  z-index: 10;
+  transition: all 0.3s ease-in-out;
+}
+
+.floatingUp:hover {
+  transform: scale(1.05) translateY(-10px);
+}
+
+body.light-mode .floatingUp {
+  color: black;
+}
+
+@media (width<1030px) {
+  html {
+    font-size: 13px;
+  }
+
+  .AboutContent {
+    flex-direction: column;
+  }
+
+  .AboutRight {
+    margin-left: 0;
+  }
+
+  .WorkSetionProject {
+    flex-direction: column;
+    align-items: normal;
+  }
+
+  .WorkSetionRight {
+    margin-top: 20px;
+    margin-left: 0;
+  }
+
+  .ContactSection .AboutContent {
+    align-items: normal;
+  }
+
+  .Form {
+    width: 100%;
+  }
+}
+
+@media (width<883px) {
+  .hero-left h1 {
+    font-size: 5rem;
+  }
+
+  .hero-left p {
+    font-size: 1.5rem;
+  }
+
+  .hero-right img {
+    width: 20rem;
+  }
+}
+
+@media (width<650px) {
+  .hero {
+    flex-direction: column-reverse;
+    gap: 10px;
+    margin-top: 10px;
+  }
+
+  .WorkSetionLeft img {
+    width: 45vw;
+  }
+
+  .WorkSetion {
+    padding: 50px;
+  }
+
+  .skills div {
+    font-size: 2.5vw;
+  }
+
+  .liveDemo {
+    font-size: 4vw;
+  }
+}
+
+@media (width<580px) {
+  html {
+    font-size: 11px;
+  }
+
+  .WorkSetion {
+    padding: 20px;
+  }
+
+  .skills div {
+    font-size: 3.5vw;
+  }
+
+  .liveDemo {
+    font-size: 5vw;
+  }
+
+  .WorkSetionHeading p {
+    font-size: 1.5rem;
+  }
+
+  .WorkSetionLeft img {
+    width: 65vw;
+  }
+
+  .WorkSetionProject {
+    margin-top: 20px;
+  }
+
+  .hero-left p {
+    font-size: 4vw;
+  }
+
+  .hero-left h1 {
+    font-size: 7vw;
+  }
+
+  .hero-link a {
+    font-size: 5vw;
+  }
+
+  .hero {
+    padding: 10px;
+  }
+
+  .ContactSection {
+    padding: 10px;
+  }
+
+  .AboutSection {
+    padding: 20px;
+  }
+
+  .AboutRight h1 {
+    font-size: 3.5vw;
+  }
+
+  .AboutContent2 button {
+    width: 9vw;
+    font-size: 2.5vw;
+  }
+}
+
+@media (width<550px) {
+  .imageCapsi img {
+    width: 25rem;
+  }
+
+  nav {
+    padding-inline: 10px;
+    margin-inline: 0;
+  }
+
+  .nav-left {
+    font-size: 25px;
+  }
+
+  .nav-right {
+    font-size: 20px;
+  }
+}
+
+@media (width<450px) {
+  .WorkSetionHeading h1 {
+    font-size: 2.7rem;
+  }
+
+  .WorkSetionHeading p {
+    font-size: 1.3rem;
+  }
+}
